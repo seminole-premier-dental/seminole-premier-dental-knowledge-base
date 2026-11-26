@@ -11,8 +11,23 @@
   "navigation": {
     "groups": [
       {
+        "group": "Dental Implants",
+        "pages": [
+          "icoi-implant-maintenance-protocol"
+        ]
+      },
+      {
+        "group": "Dental Technology",
+        "pages": [
+          "digital-dental-radiography"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
+          "patient-history-review",
+          "dental-plaque-accumulation",
+          "recall-interval-planning",
           "seminole-premier-dental-reviews"
         ]
       },
