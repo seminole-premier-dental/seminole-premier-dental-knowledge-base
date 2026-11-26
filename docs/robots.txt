@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seminole-premier-dental.github.io/seminole-premier-dental-knowledge-base/sitemap.xml
