@@ -7,14 +7,24 @@
     "light": "#3B9CD9",
     "dark": "#0B6BB3"
   },
+  "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
       {
-        "group": "Home",
+        "group": "More Topics",
         "pages": [
-          "index"
+          "seminole-premier-dental-reviews"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       }
     ]
+  },
+  "footer": {
+    "socials": {}
   }
 }
