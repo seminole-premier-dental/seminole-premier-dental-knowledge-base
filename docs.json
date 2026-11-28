@@ -11,9 +11,21 @@
   "navigation": {
     "groups": [
       {
+        "group": "Cosmetic Dentistry",
+        "pages": [
+          "american-academy-of-cosmetic-dentistry-screening-standards"
+        ]
+      },
+      {
         "group": "Dental Implants",
         "pages": [
           "icoi-implant-maintenance-protocol"
+        ]
+      },
+      {
+        "group": "TMJ & Sleep Apnea",
+        "pages": [
+          "tmj-screening"
         ]
       },
       {
@@ -26,8 +38,12 @@
         "group": "More Topics",
         "pages": [
           "patient-history-review",
+          "clinical-diagnostics",
+          "explorer-tool",
           "dental-plaque-accumulation",
+          "tartar-removal",
           "recall-interval-planning",
+          "state-dental-practice-act",
           "seminole-premier-dental-reviews"
         ]
       },
