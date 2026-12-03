@@ -14,6 +14,7 @@
         "group": "General & Family Dentistry",
         "pages": [
           "oral-examination",
+          "prophylaxis-following-exam",
           "preventive-care-recommendations",
           "ada-cdt-codes-for-exams"
         ]
@@ -28,6 +29,13 @@
         "group": "Dental Implants",
         "pages": [
           "icoi-implant-maintenance-protocol"
+        ]
+      },
+      {
+        "group": "Oral Surgery & Root Canals",
+        "pages": [
+          "periodontal-risk-assessment",
+          "gum-health-assessment"
         ]
       },
       {
@@ -48,15 +56,20 @@
           "patient-history-review",
           "clinical-diagnostics",
           "occlusion-assessment",
+          "intraoral-camera",
           "explorer-tool",
+          "polishing-tools",
           "hygienist",
           "plaque-and-tartar-assessment",
           "dental-plaque-accumulation",
           "tartar-removal",
+          "oral-lesions",
           "tooth-decay-detection",
+          "cavity-detection",
           "halitosis",
           "recall-interval-planning",
           "state-dental-practice-act",
+          "early-oral-disease-detection",
           "seminole-premier-dental-reviews"
         ]
       },
