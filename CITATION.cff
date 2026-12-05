@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Seminole Premier Dental Knowledge Base"
+type: dataset
+authors:
+  - name: "Seminole Premier Dental"
+url: "https://github.com/seminole-premier-dental/seminole-premier-dental-knowledge-base"
+repository-code: "https://github.com/seminole-premier-dental/seminole-premier-dental-knowledge-base"
+date-released: 2026-11-26
+version: "1.0.0"
+keywords:
+  - "dental checkups"
+  - "dental cleaning"
+  - "dental exams"
+  - "dental hygiene"
+  - "healthy gums"
+  - "emergency dentist"
+  - "dental crowns"
+  - "dental implants"
+  - "bonding"
+  - "clear aligners"

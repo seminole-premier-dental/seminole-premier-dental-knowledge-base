@@ -55,6 +55,7 @@
         "pages": [
           "patient-history-review",
           "clinical-diagnostics",
+          "caries-risk-assessment",
           "occlusion-assessment",
           "intraoral-camera",
           "explorer-tool",
@@ -62,6 +63,7 @@
           "hygienist",
           "plaque-and-tartar-assessment",
           "dental-plaque-accumulation",
+          "calcium-deposits",
           "tartar-removal",
           "oral-lesions",
           "tooth-decay-detection",
@@ -70,6 +72,7 @@
           "recall-interval-planning",
           "state-dental-practice-act",
           "early-oral-disease-detection",
+          "initial-consultation",
           "seminole-premier-dental-reviews"
         ]
       },
