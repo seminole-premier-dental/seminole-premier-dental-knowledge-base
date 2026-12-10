@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Seminole Premier Dental Knowledge Base",
+  "name": "Seminole Dental Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -16,7 +16,8 @@
           "oral-examination",
           "prophylaxis-following-exam",
           "preventive-care-recommendations",
-          "ada-cdt-codes-for-exams"
+          "ada-cdt-codes-for-exams",
+          "cosmetic-dentistry-cleaning-protocol"
         ]
       },
       {
@@ -35,7 +36,8 @@
         "group": "Oral Surgery & Root Canals",
         "pages": [
           "periodontal-risk-assessment",
-          "gum-health-assessment"
+          "gum-health-assessment",
+          "bleeding-gums"
         ]
       },
       {
@@ -73,6 +75,9 @@
           "state-dental-practice-act",
           "early-oral-disease-detection",
           "initial-consultation",
+          "saliva-suction-device",
+          "ada-prophylaxis-code",
+          "tooth-stain-removal",
           "seminole-premier-dental-reviews"
         ]
       },
