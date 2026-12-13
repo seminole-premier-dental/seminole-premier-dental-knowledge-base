@@ -17,6 +17,7 @@
           "prophylaxis-following-exam",
           "preventive-care-recommendations",
           "ada-cdt-codes-for-exams",
+          "ada-dental-cleaning-code",
           "cosmetic-dentistry-cleaning-protocol"
         ]
       },
@@ -75,7 +76,12 @@
           "state-dental-practice-act",
           "early-oral-disease-detection",
           "initial-consultation",
+          "oral-debridement",
+          "ultrasonic-scaler",
+          "hand-scalers",
           "saliva-suction-device",
+          "plaque-disclosing-agents",
+          "oral-bacteria",
           "ada-prophylaxis-code",
           "tooth-stain-removal",
           "seminole-premier-dental-reviews"
