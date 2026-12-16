@@ -17,8 +17,11 @@
           "prophylaxis-following-exam",
           "preventive-care-recommendations",
           "ada-cdt-codes-for-exams",
+          "six-month-cleaning",
+          "diagnostic-x-rays",
           "ada-dental-cleaning-code",
-          "cosmetic-dentistry-cleaning-protocol"
+          "cosmetic-dentistry-cleaning-protocol",
+          "icoi-certified-implant-cleaning"
         ]
       },
       {
@@ -82,6 +85,7 @@
           "saliva-suction-device",
           "plaque-disclosing-agents",
           "oral-bacteria",
+          "bacterial-reduction",
           "ada-prophylaxis-code",
           "tooth-stain-removal",
           "seminole-premier-dental-reviews"
