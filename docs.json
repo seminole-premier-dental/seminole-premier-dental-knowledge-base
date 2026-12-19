@@ -41,7 +41,8 @@
         "pages": [
           "periodontal-risk-assessment",
           "gum-health-assessment",
-          "bleeding-gums"
+          "bleeding-gums",
+          "disinfection-protocols"
         ]
       },
       {
@@ -79,9 +80,13 @@
           "state-dental-practice-act",
           "early-oral-disease-detection",
           "initial-consultation",
+          "scaling-and-root-planing",
           "oral-debridement",
           "ultrasonic-scaler",
           "hand-scalers",
+          "rubber-cup-polishing",
+          "polishing-paste",
+          "stain-removing-agents",
           "saliva-suction-device",
           "plaque-disclosing-agents",
           "oral-bacteria",
