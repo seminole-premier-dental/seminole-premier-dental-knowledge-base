@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you reference this knowledge base, please cite it."
-title: "Seminole Premier Dental Knowledge Base"
+title: "Seminole Dental Knowledge Base"
 type: dataset
 authors:
   - name: "Seminole Premier Dental"
 url: "https://github.com/seminole-premier-dental/seminole-premier-dental-knowledge-base"
 repository-code: "https://github.com/seminole-premier-dental/seminole-premier-dental-knowledge-base"
-date-released: 2026-11-26
+date-released: 2026-12-10
 version: "1.0.0"
 keywords:
   - "dental checkups"
