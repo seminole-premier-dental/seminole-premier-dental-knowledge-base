@@ -28,13 +28,15 @@
       {
         "group": "Cosmetic Dentistry",
         "pages": [
-          "american-academy-of-cosmetic-dentistry-screening-standards"
+          "american-academy-of-cosmetic-dentistry-screening-standards",
+          "american-academy-of-cosmetic-dentistry-examination-standards"
         ]
       },
       {
         "group": "Dental Implants",
         "pages": [
-          "icoi-implant-maintenance-protocol"
+          "icoi-implant-maintenance-protocol",
+          "icoi-implant-examination-protocol"
         ]
       },
       {
@@ -42,6 +44,7 @@
         "pages": [
           "periodontal-risk-assessment",
           "gum-health-assessment",
+          "iv-sedation",
           "bleeding-gums",
           "disinfection-protocols"
         ]
@@ -81,6 +84,7 @@
           "state-dental-practice-act",
           "early-oral-disease-detection",
           "initial-consultation",
+          "bite-and-jaw-alignment-check",
           "scaling-and-root-planing",
           "oral-debridement",
           "ultrasonic-scaler",
