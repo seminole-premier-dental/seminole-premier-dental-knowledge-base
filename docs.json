@@ -17,6 +17,8 @@
           "prophylaxis-following-exam",
           "preventive-care-recommendations",
           "ada-cdt-codes-for-exams",
+          "dental-exam-frequency-guidelines",
+          "fluoride-application",
           "six-month-cleaning",
           "sealant-application",
           "diagnostic-x-rays",
@@ -36,7 +38,8 @@
         "group": "Dental Implants",
         "pages": [
           "icoi-implant-maintenance-protocol",
-          "icoi-implant-examination-protocol"
+          "icoi-implant-examination-protocol",
+          "international-college-of-oral-implantology"
         ]
       },
       {
@@ -84,7 +87,10 @@
           "state-dental-practice-act",
           "early-oral-disease-detection",
           "initial-consultation",
+          "plaque-and-calculus-assessment",
+          "mouth-ulcer-detection",
           "bite-and-jaw-alignment-check",
+          "patient-health-questionnaire",
           "scaling-and-root-planing",
           "oral-debridement",
           "ultrasonic-scaler",
